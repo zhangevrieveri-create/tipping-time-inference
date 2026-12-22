@@ -1,0 +1,173 @@
+{
+ "seed": 20261229,
+ "FAC500": [
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "independent control (r = 0)",
+   "kappa": 0.8,
+   "sign_raw": {
+    "median_kappa": 0.7937500000000001,
+    "kappa_rmse": 0.0754983443527075,
+    "share_later_than_truth": 0.5,
+    "coverage90": 0.93,
+    "median_kappa_lo": 0.65,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.2250000000000001,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   },
+   "sign_pca1": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.07673819127396736,
+    "share_later_than_truth": 0.51,
+    "coverage90": 0.924,
+    "median_kappa_lo": 0.64375,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.23749999999999993,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "common innovation shock (r = 0.15)",
+   "kappa": 0.8,
+   "sign_raw": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.11945187315400291,
+    "share_later_than_truth": 0.512,
+    "coverage90": 0.768,
+    "median_kappa_lo": 0.6375000000000001,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.2250000000000001,
+    "cannot_exclude_no_approach": 0.01,
+    "power_reject_no_approach": 0.99
+   },
+   "sign_pca1": {
+    "median_kappa": 0.8,
+    "kappa_rmse": 0.08128653024948229,
+    "share_later_than_truth": 0.496,
+    "coverage90": 0.882,
+    "median_kappa_lo": 0.65,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.23749999999999993,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "common innovation shock (r = 0.35)",
+   "kappa": 0.8,
+   "sign_raw": {
+    "median_kappa": 0.7625000000000001,
+    "kappa_rmse": 0.2495690034840064,
+    "share_later_than_truth": 0.558,
+    "coverage90": 0.47,
+    "median_kappa_lo": 0.625,
+    "median_kappa_hi": 0.8625,
+    "median_length": 0.22499999999999998,
+    "cannot_exclude_no_approach": 0.092,
+    "power_reject_no_approach": 0.908
+   },
+   "sign_pca1": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.08848022377910218,
+    "share_later_than_truth": 0.512,
+    "coverage90": 0.882,
+    "median_kappa_lo": 0.6375000000000001,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.23750000000000004,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "additive stationary common factor (rho_F = 0.7)",
+   "kappa": 0.8,
+   "sign_raw": {
+    "median_kappa": 0.4,
+    "kappa_rmse": 0.5190333563461986,
+    "share_later_than_truth": 0.882,
+    "coverage90": 0.156,
+    "median_kappa_lo": 0.26875000000000004,
+    "median_kappa_hi": 0.5625,
+    "median_length": 0.20625,
+    "cannot_exclude_no_approach": 0.398,
+    "power_reject_no_approach": 0.602
+   },
+   "sign_pca1": {
+    "median_kappa": 0.8,
+    "kappa_rmse": 0.07589260504159809,
+    "share_later_than_truth": 0.47,
+    "coverage90": 0.896,
+    "median_kappa_lo": 0.65,
+    "median_kappa_hi": 0.8875000000000001,
+    "median_length": 0.23749999999999993,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "additive near-unit common factor (rho_F = 0.95)",
+   "kappa": 0.8,
+   "sign_raw": {
+    "median_kappa": 0.35625000000000007,
+    "kappa_rmse": 0.5686590586634491,
+    "share_later_than_truth": 0.686,
+    "coverage90": 0.108,
+    "median_kappa_lo": 0.0,
+    "median_kappa_hi": 0.53125,
+    "median_length": 0.0,
+    "cannot_exclude_no_approach": 0.504,
+    "power_reject_no_approach": 0.496
+   },
+   "sign_pca1": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.08178668901477795,
+    "share_later_than_truth": 0.516,
+    "coverage90": 0.922,
+    "median_kappa_lo": 0.6375000000000001,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.23750000000000004,
+    "cannot_exclude_no_approach": 0.002,
+    "power_reject_no_approach": 0.998
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "no approach + common shock (kap = 0, r = 0.35)",
+   "kappa": 0.0,
+   "sign_raw": {
+    "median_kappa": 0.0,
+    "kappa_rmse": 0.2791163511870991,
+    "share_later_than_truth": 0.0,
+    "coverage90": 0.436,
+    "median_kappa_lo": 0.0,
+    "median_kappa_hi": 0.275,
+    "median_length": 0.225,
+    "cannot_exclude_no_approach": 0.75,
+    "power_reject_no_approach": 0.25
+   },
+   "sign_pca1": {
+    "median_kappa": 0.0,
+    "kappa_rmse": 0.13274976459489488,
+    "share_later_than_truth": 0.0,
+    "coverage90": 0.904,
+    "median_kappa_lo": 0.0,
+    "median_kappa_hi": 0.28750000000000003,
+    "median_length": 0.28750000000000003,
+    "cannot_exclude_no_approach": 0.964,
+    "power_reject_no_approach": 0.03600000000000003
+   }
+  }
+ ]
+}

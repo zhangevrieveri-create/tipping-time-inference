@@ -1,0 +1,451 @@
+{
+ "seed": 20261228,
+ "E3_ANOXIA": {
+  "N_all": 13,
+  "N_indep_events": 8,
+  "static_panel_N13": {
+   "early_c": {
+    "N": 13,
+    "median": 125.84679264303149,
+    "ci95": [
+     52.68844676083718,
+     248.0516133231145
+    ]
+   },
+   "late_c": {
+    "N": 13,
+    "median": 11.873190203056648,
+    "ci95": [
+     8.146607027378495,
+     27.37079484538349
+    ]
+   },
+   "early_rho": {
+    "N": 13,
+    "median": 0.28408893841015637,
+    "ci95": [
+     0.08370001408299177,
+     0.5904416471556996
+    ]
+   },
+   "late_rho": {
+    "N": 13,
+    "median": 0.8880458521397012,
+    "ci95": [
+     0.76055416384814,
+     0.9217639845229435
+    ]
+   },
+   "late_c_mode_tukey_cal": 11.724399214289459,
+   "late_rho_mode_tukey_cal": 0.8893681678431572
+  },
+  "static_panel_N8": {
+   "early_c": {
+    "N": 8,
+    "median": 88.04946385908269,
+    "ci95": [
+     38.711486557638175,
+     455.44326085499415
+    ]
+   },
+   "late_c": {
+    "N": 8,
+    "median": 12.035263536381503,
+    "ci95": [
+     5.640784763094708,
+     126.8670333818861
+    ]
+   },
+   "early_rho": {
+    "N": 8,
+    "median": 0.41626772993032146,
+    "ci95": [
+     0.0105204677624491,
+     0.6790130952164289
+    ]
+   },
+   "late_rho": {
+    "N": 8,
+    "median": 0.8866088968052808,
+    "ci95": [
+     0.28120528245538257,
+     0.945153578623509
+    ]
+   }
+  },
+  "dynamic": {
+   "full_pre_transition_n200": {
+    "n_obs": 200,
+    "true_kappa_ref": 1.0,
+    "single_unit_reject_count": "11/13",
+    "single_unit_median_ci90_len": 0.025000000000000022,
+    "units": [
+     {
+      "event": "S1",
+      "core": "MS21",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.30000000000000004
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S6",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.925,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S7",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9750000000000001,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S8",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.925,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S9",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9750000000000001,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S1",
+      "core": "MS66",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.3875
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S3",
+      "core": "MS21",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.925,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S3",
+      "core": "MS66",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9625,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S3",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9750000000000001,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S4",
+      "core": "MS66",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9750000000000001,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S4",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9750000000000001,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S5",
+      "core": "MS66",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9375,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S5",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9750000000000001,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     }
+    ],
+    "panel_N13": {
+     "plain_sign": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.9875,
+       0.9875
+      ]
+     },
+     "arma_sign": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.9875,
+       0.9875
+      ]
+     },
+     "aic_two_group": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.9875,
+       0.9875
+      ],
+      "pi_hat": 0.8499999999999999
+     }
+    },
+    "panel_N8_indep": {
+     "plain_sign": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.9875,
+       0.9875
+      ]
+     },
+     "arma_sign": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.9875,
+       0.9875
+      ]
+     },
+     "aic_two_group": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.9875,
+       0.9875
+      ],
+      "pi_hat": 0.8499999999999999
+     }
+    }
+   },
+   "ahead_2000yr_cutoff_n160": {
+    "n_obs": 160,
+    "true_kappa_ref": 0.8,
+    "single_unit_reject_count": "5/13",
+    "single_unit_median_ci90_len": 0.28750000000000003,
+    "units": [
+     {
+      "event": "S1",
+      "core": "MS21",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.28750000000000003
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S6",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.42500000000000004,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S7",
+      "core": "64PE",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.9875
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S8",
+      "core": "64PE",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9750000000000001,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S9",
+      "core": "64PE",
+      "kappa_mle": 0.8375,
+      "cal_ci90": [
+       0.28750000000000003,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S1",
+      "core": "MS66",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.55
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S3",
+      "core": "MS21",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.28750000000000003
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S3",
+      "core": "MS66",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.8,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S3",
+      "core": "64PE",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.2625
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S4",
+      "core": "MS66",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.1875
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S4",
+      "core": "64PE",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.2
+      ],
+      "excludes_no_approach": false
+     },
+     {
+      "event": "S5",
+      "core": "MS66",
+      "kappa_mle": 0.9875,
+      "cal_ci90": [
+       0.9625,
+       0.9875
+      ],
+      "excludes_no_approach": true
+     },
+     {
+      "event": "S5",
+      "core": "64PE",
+      "kappa_mle": 0.0,
+      "cal_ci90": [
+       0.0,
+       0.5625
+      ],
+      "excludes_no_approach": false
+     }
+    ],
+    "panel_N13": {
+     "plain_sign": {
+      "kappa": 0.0125,
+      "ci90": [
+       0.0,
+       0.9875
+      ]
+     },
+     "arma_sign": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.0,
+       0.9875
+      ]
+     },
+     "aic_two_group": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.0,
+       0.9875
+      ],
+      "pi_hat": 0.35
+     }
+    },
+    "panel_N8_indep": {
+     "plain_sign": {
+      "kappa": 0.0125,
+      "ci90": [
+       0.0,
+       0.9875
+      ]
+     },
+     "arma_sign": {
+      "kappa": 0.0,
+      "ci90": [
+       0.0,
+       0.9875
+      ]
+     },
+     "aic_two_group": {
+      "kappa": 0.9875,
+      "ci90": [
+       0.0,
+       0.9875
+      ],
+      "pi_hat": 0.35
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "seed": 20261228,
+ "E4_DAPHNIA": {
+  "detrend_comparison": {
+   "cmean_detrend": {
+    "crit_early": {
+     "label": "cmean_detrend_crit_early",
+     "N": 30,
+     "n": 12,
+     "single_unit_med_inv95_rho_len": 0.9808514073733854,
+     "panel_rho_median": 0.7458753048638478,
+     "panel_rho_sign_ci95": [
+      0.6359302356331971,
+      0.891810218492318
+     ],
+     "panel_c_median": 3.5195052178387165,
+     "panel_c_sign_ci95": [
+      1.3740231429169083,
+      5.431996968711598
+     ]
+    },
+    "crit_late": {
+     "label": "cmean_detrend_crit_late",
+     "N": 30,
+     "n": 12,
+     "single_unit_med_inv95_rho_len": 0.6984375,
+     "panel_rho_median": 0.9869478070061566,
+     "panel_rho_sign_ci95": [
+      0.7090016080065226,
+      1.0
+     ],
+     "panel_c_median": 0.15870692132963649,
+     "panel_c_sign_ci95": [
+      -0.0,
+      4.126769813523684
+     ]
+    },
+    "ctrl_early": {
+     "label": "cmean_detrend_ctrl_early",
+     "N": 25,
+     "n": 12,
+     "single_unit_med_inv95_rho_len": 0.7625000000000001,
+     "panel_rho_median": 0.8812713211244583,
+     "panel_rho_sign_ci95": [
+      0.6706977348311873,
+      0.9844623335970552
+     ],
+     "panel_c_median": 1.516676771574609,
+     "panel_c_sign_ci95": [
+      0.1879156927066124,
+      4.7932405584309485
+     ]
+    },
+    "ctrl_late": {
+     "label": "cmean_detrend_ctrl_late",
+     "N": 25,
+     "n": 12,
+     "single_unit_med_inv95_rho_len": 0.83125,
+     "panel_rho_median": 0.8189802051076819,
+     "panel_rho_sign_ci95": [
+      0.6453800807138396,
+      1.0
+     ],
+     "panel_c_median": 2.3963443801061617,
+     "panel_c_sign_ci95": [
+      -0.0,
+      5.254990359775508
+     ]
+    },
+    "crit_full24": {
+     "label": "cmean_detrend_crit_full24",
+     "N": 30,
+     "n": 24,
+     "single_unit_med_inv95_rho_len": 0.5715246093750002,
+     "panel_rho_median": 0.7437610634980771,
+     "panel_rho_sign_ci95": [
+      0.65539778151429,
+      0.8690000319186013
+     ],
+     "panel_c_median": 7.1048519490232,
+     "panel_c_sign_ci95": [
+      3.3698908076755085,
+      10.140310263770413
+     ]
+    },
+    "ctrl_full24": {
+     "label": "cmean_detrend_ctrl_full24",
+     "N": 25,
+     "n": 24,
+     "single_unit_med_inv95_rho_len": 0.5779318359375001,
+     "panel_rho_median": 0.7729904306970293,
+     "panel_rho_sign_ci95": [
+      0.7040556479053534,
+      0.8719021911121578
+     ],
+     "panel_c_median": 6.179726637743355,
+     "panel_c_sign_ci95": [
+      3.2898726604808024,
+      8.421549135069771
+     ]
+    },
+    "med_delta_rho_crit": 0.08360907656248129,
+    "med_delta_rho_ctrl": 0.0,
+    "mann_whitney_p_crit_gt_ctrl": 0.07181846286589545
+   },
+   "linear_detrend": {
+    "crit_early": {
+     "label": "linear_detrend_crit_early",
+     "N": 30,
+     "n": 12,
+     "single_unit_med_inv95_rho_len": 0.671875,
+     "panel_rho_median": 0.8835811308376194,
+     "panel_rho_sign_ci95": [
+      0.7537520535983593,
+      1.0
+     ],
+     "panel_c_median": 1.4852936640748013,
+     "panel_c_sign_ci95": [
+      -0.0,
+      3.3923016772302077
+     ]
+    },
+    "crit_late": {
+     "label": "linear_detrend_crit_late",
+     "N": 30,
+     "n": 12,
+     "single_unit_med_inv95_rho_len": 0.7557291666666667,
+     "panel_rho_median": 0.8614432889280934,
+     "panel_rho_sign_ci95": [
+      0.6456417346923383,
+      1.0
+     ],
+     "panel_c_median": 1.7909080696128814,
+     "panel_c_sign_ci95": [
+      -0.0,
+      5.250126231613603
+     ]
+    },
+    "ctrl_early": {
+     "label": "linear_detrend_ctrl_early",
+     "N": 25,
+     "n": 12,
+     "single_unit_med_inv95_rho_len": 0.9684888719513636,
+     "panel_rho_median": 0.7728528227438347,
+     "panel_rho_sign_ci95": [
+      0.683893231829889,
+      0.9815240724788566
+     ],
+     "panel_c_median": 3.091999752095449,
+     "panel_c_sign_ci95": [
+      0.22378487223086146,
+      4.559441608313351
+     ]
+    },
+    "ctrl_late": {
+     "label": "linear_detrend_ctrl_late",
+     "N": 25,
+     "n": 12,
+     "single_unit_med_inv95_rho_len": 0.6000000000000001,
+     "panel_rho_median": 1.0,
+     "panel_rho_sign_ci95": [
+      0.8539591556764895,
+      1.0
+     ],
+     "panel_c_median": 0.0,
+     "panel_c_sign_ci95": [
+      -0.0,
+      1.8944629609683417
+     ]
+    },
+    "crit_full24": {
+     "label": "linear_detrend_crit_full24",
+     "N": 30,
+     "n": 24,
+     "single_unit_med_inv95_rho_len": 0.6317525390625002,
+     "panel_rho_median": 0.7226222553918916,
+     "panel_rho_sign_ci95": [
+      0.5748679261836513,
+      0.7966644226915054
+     ],
+     "panel_c_median": 7.801742250646258,
+     "panel_c_sign_ci95": [
+      5.455721746413136,
+      13.286758995889201
+     ]
+    },
+    "ctrl_full24": {
+     "label": "linear_detrend_ctrl_full24",
+     "N": 25,
+     "n": 24,
+     "single_unit_med_inv95_rho_len": 0.5869019531250002,
+     "panel_rho_median": 0.773192933026236,
+     "panel_rho_sign_ci95": [
+      0.6302611414298722,
+      0.8504448115464999
+     ],
+     "panel_c_median": 6.173440118249255,
+     "panel_c_sign_ci95": [
+      3.8878982081696405,
+      11.07890484662484
+     ]
+    },
+    "med_delta_rho_crit": 0.0,
+    "med_delta_rho_ctrl": 0.07159283370099168,
+    "mann_whitney_p_crit_gt_ctrl": 0.9055609732988859
+   }
+  },
+  "real_contamination_test": [
+   {
+    "label": "0% contam (30 crit)",
+    "N": 30,
+    "median_sign": {
+     "c": 0.0,
+     "ci95": [
+      -0.0,
+      -0.0
+     ]
+    },
+    "mode_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "mode_huber_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "mode_tukey_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "label": "33% contam (30 crit + 15 real ctrl)",
+    "N": 45,
+    "median_sign": {
+     "c": 0.0,
+     "ci95": [
+      -0.0,
+      1.4242624022717427
+     ]
+    },
+    "mode_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    "mode_huber_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      1.0305263221077656
+     ]
+    },
+    "mode_tukey_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      1.21726491860531
+     ]
+    }
+   },
+   {
+    "label": "40% contam (30 crit + 20 real ctrl)",
+    "N": 50,
+    "median_sign": {
+     "c": 0.0,
+     "ci95": [
+      -0.0,
+      2.0583078768690246
+     ]
+    },
+    "mode_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      1.7499999999999991
+     ]
+    },
+    "mode_huber_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      1.769015592988558
+     ]
+    },
+    "mode_tukey_cal": {
+     "c": 0.0,
+     "ci95": [
+      0.0,
+      1.965289553065639
+     ]
+    }
+   }
+  ]
+ }
+}

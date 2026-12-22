@@ -1,0 +1,285 @@
+{
+ "seed": 20261229,
+ "UA500": [
+  {
+   "N": 30,
+   "R": 500,
+   "scenario": "het lam0, white noise (theta = 0)",
+   "kappa": 0.8,
+   "plain_sign": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.15588557502219377,
+    "share_later_than_truth": 0.534,
+    "coverage90": 0.912,
+    "median_kappa_lo": 0.5125000000000001,
+    "median_kappa_hi": 0.9500000000000001,
+    "median_length": 0.425,
+    "cannot_exclude_no_approach": 0.1,
+    "power_reject_no_approach": 0.9
+   },
+   "arma_sign": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.16033948359652403,
+    "share_later_than_truth": 0.516,
+    "coverage90": 0.918,
+    "median_kappa_lo": 0.5,
+    "median_kappa_hi": 0.9875,
+    "median_length": 0.4375,
+    "cannot_exclude_no_approach": 0.096,
+    "power_reject_no_approach": 0.904
+   }
+  },
+  {
+   "N": 30,
+   "R": 500,
+   "scenario": "het lam0, positive MA (theta = +0.4)",
+   "kappa": 0.8,
+   "plain_sign": {
+    "median_kappa": 0.7937500000000001,
+    "kappa_rmse": 0.17277785593067185,
+    "share_later_than_truth": 0.5,
+    "coverage90": 0.902,
+    "median_kappa_lo": 0.5125000000000001,
+    "median_kappa_hi": 0.9625,
+    "median_length": 0.4375,
+    "cannot_exclude_no_approach": 0.136,
+    "power_reject_no_approach": 0.864
+   },
+   "arma_sign": {
+    "median_kappa": 0.775,
+    "kappa_rmse": 0.15973121955334843,
+    "share_later_than_truth": 0.564,
+    "coverage90": 0.888,
+    "median_kappa_lo": 0.51875,
+    "median_kappa_hi": 0.9375,
+    "median_length": 0.4125,
+    "cannot_exclude_no_approach": 0.07,
+    "power_reject_no_approach": 0.9299999999999999
+   }
+  },
+  {
+   "N": 30,
+   "R": 500,
+   "scenario": "het lam0, negative MA / obs noise (theta = -0.4)",
+   "kappa": 0.8,
+   "plain_sign": {
+    "median_kappa": 0.7250000000000001,
+    "kappa_rmse": 0.17233869269551746,
+    "share_later_than_truth": 0.706,
+    "coverage90": 0.9,
+    "median_kappa_lo": 0.4625,
+    "median_kappa_hi": 0.8875000000000001,
+    "median_length": 0.425,
+    "cannot_exclude_no_approach": 0.08,
+    "power_reject_no_approach": 0.92
+   },
+   "arma_sign": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.15572110486379168,
+    "share_later_than_truth": 0.512,
+    "coverage90": 0.898,
+    "median_kappa_lo": 0.48750000000000004,
+    "median_kappa_hi": 0.9375,
+    "median_length": 0.42500000000000004,
+    "cannot_exclude_no_approach": 0.056,
+    "power_reject_no_approach": 0.944
+   }
+  },
+  {
+   "N": 30,
+   "R": 500,
+   "scenario": "het lam0 & het theta in [-0.4, +0.4]",
+   "kappa": 0.8,
+   "plain_sign": {
+    "median_kappa": 0.75,
+    "kappa_rmse": 0.1640722020940781,
+    "share_later_than_truth": 0.592,
+    "coverage90": 0.916,
+    "median_kappa_lo": 0.49375,
+    "median_kappa_hi": 0.9500000000000001,
+    "median_length": 0.4375,
+    "cannot_exclude_no_approach": 0.106,
+    "power_reject_no_approach": 0.894
+   },
+   "arma_sign": {
+    "median_kappa": 0.7625000000000001,
+    "kappa_rmse": 0.16770696169211344,
+    "share_later_than_truth": 0.59,
+    "coverage90": 0.934,
+    "median_kappa_lo": 0.47500000000000003,
+    "median_kappa_hi": 0.9375,
+    "median_length": 0.4625,
+    "cannot_exclude_no_approach": 0.096,
+    "power_reject_no_approach": 0.904
+   }
+  },
+  {
+   "N": 30,
+   "R": 500,
+   "scenario": "no approach, het lam0, theta = -0.4",
+   "kappa": 0.0,
+   "plain_sign": {
+    "median_kappa": 0.0125,
+    "kappa_rmse": 0.17361055555466667,
+    "share_later_than_truth": 0.0,
+    "coverage90": 0.952,
+    "median_kappa_lo": 0.0,
+    "median_kappa_hi": 0.41875000000000007,
+    "median_length": 0.41250000000000003,
+    "cannot_exclude_no_approach": 0.952,
+    "power_reject_no_approach": 0.04800000000000004
+   },
+   "arma_sign": {
+    "median_kappa": 0.0,
+    "kappa_rmse": 0.1901019463340657,
+    "share_later_than_truth": 0.0,
+    "coverage90": 0.902,
+    "median_kappa_lo": 0.0,
+    "median_kappa_hi": 0.48750000000000004,
+    "median_length": 0.47500000000000003,
+    "cannot_exclude_no_approach": 0.928,
+    "power_reject_no_approach": 0.07199999999999995
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "het lam0, white noise (theta = 0)",
+   "kappa": 0.8,
+   "plain_sign": {
+    "median_kappa": 0.8,
+    "kappa_rmse": 0.08137106365287355,
+    "share_later_than_truth": 0.476,
+    "coverage90": 0.908,
+    "median_kappa_lo": 0.65,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.23749999999999993,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   },
+   "arma_sign": {
+    "median_kappa": 0.8125,
+    "kappa_rmse": 0.08259275089255716,
+    "share_later_than_truth": 0.44,
+    "coverage90": 0.91,
+    "median_kappa_lo": 0.65,
+    "median_kappa_hi": 0.9,
+    "median_length": 0.25,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "het lam0, positive MA (theta = +0.4)",
+   "kappa": 0.8,
+   "plain_sign": {
+    "median_kappa": 0.8,
+    "kappa_rmse": 0.08552411940499592,
+    "share_later_than_truth": 0.442,
+    "coverage90": 0.922,
+    "median_kappa_lo": 0.65,
+    "median_kappa_hi": 0.8875000000000001,
+    "median_length": 0.25,
+    "cannot_exclude_no_approach": 0.004,
+    "power_reject_no_approach": 0.996
+   },
+   "arma_sign": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.0769171632342223,
+    "share_later_than_truth": 0.518,
+    "coverage90": 0.914,
+    "median_kappa_lo": 0.65,
+    "median_kappa_hi": 0.8875000000000001,
+    "median_length": 0.2250000000000001,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "het lam0, negative MA / obs noise (theta = -0.4)",
+   "kappa": 0.8,
+   "plain_sign": {
+    "median_kappa": 0.7375,
+    "kappa_rmse": 0.10069756700139283,
+    "share_later_than_truth": 0.812,
+    "coverage90": 0.838,
+    "median_kappa_lo": 0.6000000000000001,
+    "median_kappa_hi": 0.8375,
+    "median_length": 0.22499999999999998,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   },
+   "arma_sign": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.0741704118904567,
+    "share_later_than_truth": 0.538,
+    "coverage90": 0.912,
+    "median_kappa_lo": 0.6625000000000001,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.21250000000000002,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "het lam0 & het theta in [-0.4, +0.4]",
+   "kappa": 0.8,
+   "plain_sign": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.08683857149907523,
+    "share_later_than_truth": 0.57,
+    "coverage90": 0.894,
+    "median_kappa_lo": 0.6375000000000001,
+    "median_kappa_hi": 0.875,
+    "median_length": 0.2375,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   },
+   "arma_sign": {
+    "median_kappa": 0.7875000000000001,
+    "kappa_rmse": 0.08450036982167593,
+    "share_later_than_truth": 0.544,
+    "coverage90": 0.896,
+    "median_kappa_lo": 0.6375000000000001,
+    "median_kappa_hi": 0.8875000000000001,
+    "median_length": 0.25,
+    "cannot_exclude_no_approach": 0.0,
+    "power_reject_no_approach": 1.0
+   }
+  },
+  {
+   "N": 100,
+   "R": 500,
+   "scenario": "no approach, het lam0, theta = -0.4",
+   "kappa": 0.0,
+   "plain_sign": {
+    "median_kappa": 0.0125,
+    "kappa_rmse": 0.11122752581982573,
+    "share_later_than_truth": 0.0,
+    "coverage90": 0.96,
+    "median_kappa_lo": 0.0,
+    "median_kappa_hi": 0.2625,
+    "median_length": 0.25625,
+    "cannot_exclude_no_approach": 0.96,
+    "power_reject_no_approach": 0.040000000000000036
+   },
+   "arma_sign": {
+    "median_kappa": 0.0125,
+    "kappa_rmse": 0.12773997025207107,
+    "share_later_than_truth": 0.0,
+    "coverage90": 0.908,
+    "median_kappa_lo": 0.0,
+    "median_kappa_hi": 0.30625,
+    "median_length": 0.30000000000000004,
+    "cannot_exclude_no_approach": 0.916,
+    "power_reject_no_approach": 0.08399999999999996
+   }
+  }
+ ]
+}
